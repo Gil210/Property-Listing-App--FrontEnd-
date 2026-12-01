@@ -190,6 +190,12 @@ button { color: inherit; }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: #91a58a; box-shadow: 0 0 0 3px rgba(145,165,138,.12); }
 .field input::placeholder, .field textarea::placeholder { color: #abb1aa; }
 .field textarea { padding-top: 11px; resize: vertical; }
+.password-input-wrap { position: relative; display: block; }
+.password-input-wrap input { padding-right: 44px; }
+.password-input-wrap input::-ms-reveal { display: none; }
+.password-toggle { position: absolute; top: 50%; right: 3px; display: grid; width: 38px; height: 38px; padding: 0; place-items: center; transform: translateY(-50%); border: 0; border-radius: 3px; background: transparent; color: #788278; cursor: pointer; }
+.password-toggle:hover { color: #436449; }
+.password-toggle:focus-visible { outline: 2px solid #5e7b60; outline-offset: -3px; }
 .field-hint { color: #969d96; font-weight: 400; }
 .auth-submit { width: 100%; justify-content: space-between; min-height: 48px; margin-top: 6px; }
 .auth-switch { margin: 20px 0 0; color: #757d75; text-align: center; font-size: 12px; }
